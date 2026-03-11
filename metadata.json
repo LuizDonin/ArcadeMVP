@@ -1,0 +1,5 @@
+{
+  "name": "Arcade",
+  "description": "Uma ferramenta completa para gerenciamento de tarefas e demandas, que ajuda a organizar projetos em categorias personalizadas, com campos específicos, prazos e status de acompanhamento.\n\nDesenvolvida internamente pela Arco Educação por meio da iniciativa Tech First, do grupo Genera, a aplicação foi pensada para facilitar a organização e o fluxo das demandas de ilustração de forma simples e eficiente.",
+  "requestFramePermissions": []
+}

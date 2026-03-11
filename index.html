@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arcade - Task Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "pako": "https://esm.sh/pako@2.1.0",
+    "buffer": "https://esm.sh/buffer@^6.0.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0"
+  }
+}
+</script>
+    <style>
+      :root {
+        --bg-main: #0d0f14;
+        --bg-card: #16181d;
+        --text-primary: #ffffff;
+        --text-secondary: #94a3b8;
+        --border-color: rgba(30, 41, 59, 0.5);
+      }
+
+      .light-mode {
+        --bg-main: #f8fafc;
+        --bg-card: #ffffff;
+        --text-primary: #0f172a;
+        --text-secondary: #64748b;
+        --border-color: #e2e8f0;
+      }
+
+      body {
+        background-color: var(--bg-main);
+        color: var(--text-primary);
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+
+      .theme-card { background-color: var(--bg-card); border-color: var(--border-color); }
+      .theme-text-main { color: var(--text-primary); }
+      .theme-text-sec { color: var(--text-secondary); }
+
+      .print-only { display: none; }
+    </style>
+    <style media="print">
+      @page { size: A4; margin: 1.5cm; }
+      body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      .no-print { display: none !important; }
+      .print-only { display: block !important; }
+      body, #root, main { background-color: #ffffff !important; color: #000000 !important; }
+      header, .task-box { border-color: #cccccc !important; background-color: #f9fafb !important; page-break-inside: avoid; }
+    </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-[#0d0f14] text-white">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
